@@ -1,5 +1,4 @@
-Android To-Do List Application
-Graduate-Level Mobile Development Project
+Android To-Do List Application (COM437)
 
 Project Overview
 
